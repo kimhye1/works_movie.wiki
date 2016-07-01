@@ -7,6 +7,7 @@
 ##### 5. [기술 검토](#technicalReview)
 ##### 6. [설계도](#structure)
 ##### 7. [이슈 내용 (문제점 & 해결 방법)](#problemAndSolution)
+##### 8. [참고 문헌](#reference)
 
 <br>
 ***
@@ -27,3 +28,5 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="structure"></a>설계도
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
+
+## <a name="reference"></a>참고 문헌
