@@ -23,7 +23,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing
 
 ## <a name="features"></a>프로토타입 및 Flow 설계
-[Imgur](http://i.imgur.com/JGM0vqH.jpg)
+![flow설계](http://i.imgur.com/JGM0vqH.jpg)
 
 
 ① Root 뷰컨트롤러에는 동영상 촬영 버튼과 내 동영상 보기 버튼이 있다. 동영상 촬영 버튼을 누르면 카메라로 촬영되는 화면이 뜬다.<br><br>
