@@ -2,8 +2,8 @@
 ### 목차
 ##### 1. [프로젝트 선정](#selectedProject)
 ##### 2. [목표 및 예상 결과물](#purpose)
-##### 3. [일정 산정](#schedule)
-##### 4. [상세 기능](#features)
+##### 3. [Feature일정 산정 및 상세 기능 명세](#schedule)
+##### 4. [프로토타입 및 Flow 설계](#prototype)
 ##### 5. [기술 검토](#technicalReview)
 ##### 6. [설계도](#structure)
 ##### 7. [이슈 내용 (문제점 & 해결 방법)](#problemAndSolution)
@@ -22,9 +22,8 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
 https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing
 
-## <a name="features"></a>프로토타입 및 Flow 설계
+## <a name="prototype"></a>프로토타입 및 Flow 설계
 ![flow설계](http://i.imgur.com/qaji1pp.jpg)
-
 
 ① Root 뷰컨트롤러에는 동영상 촬영 버튼과 내 동영상 보기 버튼이 있다. 동영상 촬영 버튼을 누르면 카메라로 촬영되는 화면이 뜬다.<br><br>
 ② 촬영 버튼을 누르면 버튼을 누르고 있는 시간 동안 동영상이 녹화되고 버튼에서 손을 떼면 녹화가 중지된다. 휴지통 모양 버튼을 누르면 이전 터치에서 녹화된 동영상이 리셋된다. 확인 버튼을 누르면 동영상 촬영이 완료되고, WMPlayAndStoreVideoViewController로 이동한다.<br><br>
