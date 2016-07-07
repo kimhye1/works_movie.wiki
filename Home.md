@@ -14,7 +14,7 @@
 <br>
 
 ## <a name="selectedProject"></a>프로젝트 선정
-_짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라인의 스냅무비와 동일한 기능)_
+_짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라인의 스냅무비 참고)_
 
 ## <a name="purpose"></a>목표 및 예상 결과물 
 각각 별도의 프로토타이핑 프로젝트 & 별도 앱으로 결과물을 만듬.
@@ -22,6 +22,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
 ![일정 산정 및 상세 기능 명세](http://i.imgur.com/1sKikc2.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing
+<br><br>
 
 ## <a name="prototype"></a>프로토타입 및 Flow 설계
 ![flow설계](http://i.imgur.com/qaji1pp.jpg)
