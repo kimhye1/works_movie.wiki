@@ -33,7 +33,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 <br><br>
 
 ## <a name="prototype"></a>프로토타입 및 Flow 설계
-![flow설계](http://i.imgur.com/EhCk8l7.jpg)
+![flow설계](http://i.imgur.com/QzOx5M9.jpg)
 
 ① Root 뷰컨트롤러에는 동영상 촬영 버튼과 내 동영상 보기 버튼이 있다. 동영상 촬영 버튼을 누르면 카메라로 촬영되는 화면이 뜬다.<br><br>
 ② 촬영 버튼을 누르면 버튼을 누르고 있는 시간 동안 동영상이 녹화되고 버튼에서 손을 떼면 녹화가 중지된다. 휴지통 모양 버튼을 누르면 이전 터치에서 녹화된 동영상이 리셋된다. 확인 버튼을 누르면 동영상 촬영이 완료되고, WMPlayAndStoreVideoViewController로 이동한다.<br><br>
