@@ -50,5 +50,18 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="structure"></a>설계도
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
+- 컨스트레인트로 뷰의 배치를 지정하기 위해서는 view.translatesAutoresizingMaskIntoConstraints = NO; 를 해줘야하는 이유를 이해했다. super 뷰의 크기에 따라 child뷰의 크기가 auto resizing되는 방식이 iOS의 예전 기본 방식이 었는데, 오토레이아웃이 도입되면서 auto resizing을 하는 부분이 컨스트레인트로 만들어지게 된다. 따라서 auto resizing에 해당하는 컨스트레인트가 생성되지 않도록 설정을 해줘야만 내가 의도하는대로 컨스트레인트가 충돌나지 않고 설정 할 수 있다는 것을 알게되었다.
+
+- [[UICollectionView alloc] init]을 호출한 뒤 실행하면 계속 앱이 죽는 문제가 발생. 
+Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을 하는데, collection view에게 cell들간의 간격이나 cell의 크기에 관한 정보를 전혀 알려주지 않았기 때문에 발생하는 문제였다. 그래서 생성자를 확인하니 initWithFrame:layout:이라는 초기화 메소드가 있다는 것을 알게 되어, UICollectionViewFlowLayout이라는 default레이아웃을 파라미터로 전달했더니 Collection View가 화면에 잘 나왔다.
+
+- Collection view를 화면에 표현하기 위해서는 UICollectionViewDelegate와, UICollectionViewDataSource라는 두개의 델리게이트를 반드시 구현해야한다. 왜냐면 Collection view를 생성하여 뷰컨트롤러의 root 뷰에 붙이기는 했지만, cell에 어떤 데이터가 들어갈지, cell은 몇개나 보여줘야할지에 대한 정보를 Collection View는 전혀 알지 못한다. 따라서 Collection View가 내가 몇개의 cell을 표현해야돼?라고 물으면 대답해줄 수 있는 메소드를 dataSource역할을 하는 객체에 반드시 구현되어 있어야하고, Collection View가 각 Cell에 어떤 정보를 표현해야돼? 라고 물으면 ~~한 cell을 보여줘 라고 대답해줄 수 있는 메소드가 역시 dataSource에 구현되어 있어야한다. 또한 각 cell이 선택되었을 때 어떤 처리를 할 것인지를 구현하기 위해서는 delegate 객체에 collectionView:didSelectItemAtIndexPath:메소드가 구현되어 있어야한다.
+
+- Collection View의 Cell이 재사용 되는 메카니즘에 대한 이해. 예를 들어서 컬렉션 뷰가 1000개의 사진 이미지를 표시해야 한다고 할 때 한 번에 사용자에게 보여지게 되는 셀들은 화면의 제약 때문에 몇 개 되지 않는다. 그런데 화면에서 나타났다가 사라지는 수많은 셀들을 모두 만들어 둔다면 비효율 적일 것이다. 대신 몇 개의 셀만 생성해 놓고 적절히 셀들을 재사용 한다면 훨씬 효율적일 것이다. 따라서 collectionView:cellForRowAtIndexPath:메소드에서 cell객체를 직접 생성하는 것이 아니라, Collection view에 cell객체를 등록해놓고 Collection view가 알아서 재사용할 cell이 없으면 객체를 생성해서 건내주고, 재사용할 cell이 있으면 그 cell을 건내주도록 dequeueReusableCellWithReuseIdentifier:forIndexPath: 메소드를 이용해야하는 이유를 이해하게 되었다. 또한 Collection View에 여러가지 타입의 Cell이 들어올 수 도 있으므로 이를 구분 할 수 있도록 reuseableIdentifier를 매개변수로 전달해야한다는 점도 이해하였다.
+
+- Collection View에 등록해둔 UICollectionViewCell객체는 initWithFrame:메소드로 초기화 된다는 점을 알게되었다.(UICollectionViewCell을 상속받은 객체에 init을 오버라이딩하여 필요한 초기화 작업을 했는데 아무런 변화가 없어 한참 시간을 보냈는데, 알고보니, UICollectionViewCell은 내가 직접 생성하지 않고 CollectionView에 등록해두면 CollectionView가 생성하게 되는데, 이때 CollectionView가 Cell을 초기화하는 메소드가 initWithFrame:여서 내가 구현한 코드가 하나도 실행이 안되는 것이었다
+
+- 실제 이미지를 그대로 가져와 Collection view에 넣어 표시하다보니, 큰 이미지들이 동시에 표시되어야해서 화면이 버벅이다가 결국 메모리가 넘쳐 앱이 죽어버리는 현상이 발생했다. Collection View에 표시되는 이미지는 굉장히 작은데, 원본 이미지를 가져올 필요는 없다고 생각됐고, PHImageManager에서 이미지를 불러올 때, 이미지 크기를 지정하여 보내면 그 크기에 맞는 thumbnail로 UIImage를 받을 수 있다는 점을 알게 되었다.
+
 
 ## <a name="reference"></a>참고 문헌
