@@ -62,6 +62,20 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 - Collection View에 등록해둔 UICollectionViewCell객체는 initWithFrame:메소드로 초기화 된다는 점을 알게되었다.(UICollectionViewCell을 상속받은 객체에 init을 오버라이딩하여 필요한 초기화 작업을 했는데 아무런 변화가 없어 한참 시간을 보냈는데, 알고보니, UICollectionViewCell은 내가 직접 생성하지 않고 CollectionView에 등록해두면 CollectionView가 생성하게 되는데, 이때 CollectionView가 Cell을 초기화하는 메소드가 initWithFrame:여서 내가 구현한 코드가 하나도 실행이 안되는 것이었다
 
 - 실제 이미지를 그대로 가져와 Collection view에 넣어 표시하다보니, 큰 이미지들이 동시에 표시되어야해서 화면이 버벅이다가 결국 메모리가 넘쳐 앱이 죽어버리는 현상이 발생했다. Collection View에 표시되는 이미지는 굉장히 작은데, 원본 이미지를 가져올 필요는 없다고 생각됐고, PHImageManager에서 이미지를 불러올 때, 이미지 크기를 지정하여 보내면 그 크기에 맞는 thumbnail로 UIImage를 받을 수 있다는 점을 알게 되었다.
-
+<br><br>
 
 ## <a name="reference"></a>참고 문헌
+- 컬렉션 뷰 참고 자료
+https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1
+
+- 로컬 디바이스에 저장된 사진 가져오는 애플 샘플 코드
+https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html
+
+- AVCaptureSession 관련 참고 자료
+https://www.youtube.com/watch?v=Xv1FfqVy-KM 
+https://developer.apple.com/library/ios/samplecode/AVCam/Listings/AVCam_AAPLCameraViewController_m.html#//apple_ref/doc/uid/DTS40010112-AVCam_AAPLCameraViewController_m-DontLinkElementID_6   
+https://books.google.co.kr/books?id=2sajAgAAQBAJ&pg=PT425&lpg=PT425&dq=AVCaptureSession&source=bl&ots=PcKCc5WLxe&sig=KEv9xGp-eE16TC4fzZGH4E45iZk&hl=ko&sa=X&ved=0ahUKEwj538PJtM_NAhVJGJQKHYQVDpoQ6AEIUzAJ#v=onepage&q=AVCaptureSession&f=false
+ 
+- circular button 
+http://stackoverflow.com/questions/6952755/how-to-create-a-round-button
+
