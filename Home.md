@@ -46,6 +46,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
 - AV Foundation Framework : 카메라 촬영 화면을 앱에 노출
 - PHAsset : 로컬에 저장된 이미지를 불러오기 위함 
+- Share Extension : 동영상 공유 기능 
 
 ## <a name="structure"></a>설계도
 
