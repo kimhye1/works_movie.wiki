@@ -46,9 +46,11 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
 - AV Foundation Framework : 카메라 촬영 화면을 앱에 노출
 - PHAsset : 로컬에 저장된 이미지를 불러오기 위함 
-- Share Extension : 동영상 공유 기능 
+- Share Extension : 동영상 공유 기능 <br><br>
 
 ## <a name="structure"></a>설계도
+![설계도](http://i.imgur.com/cIEG6yA.png)
+<br><br>
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
 - 컨스트레인트로 뷰의 배치를 지정하기 위해서는 view.translatesAutoresizingMaskIntoConstraints = NO; 를 해줘야하는 이유를 이해했다. super 뷰의 크기에 따라 child뷰의 크기가 auto resizing되는 방식이 iOS의 예전 기본 방식이 었는데, 오토레이아웃이 도입되면서 auto resizing을 하는 부분이 컨스트레인트로 만들어지게 된다. 따라서 auto resizing에 해당하는 컨스트레인트가 생성되지 않도록 설정을 해줘야만 내가 의도하는대로 컨스트레인트가 충돌나지 않고 설정 할 수 있다는 것을 알게되었다.
