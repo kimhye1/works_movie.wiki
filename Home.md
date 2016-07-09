@@ -49,7 +49,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 - Share Extension : 동영상 공유 기능 <br><br>
 
 ## <a name="structure"></a>설계도
-![설계도](http://i.imgur.com/cIEG6yA.png)
+![설계도](http://i.imgur.com/RmUjqXV.png)
 <br><br>
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
