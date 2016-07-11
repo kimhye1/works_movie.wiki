@@ -50,6 +50,8 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 
 ## <a name="structure"></a>설계도
 ![설계도](http://i.imgur.com/RmUjqXV.png)
+####클래스 설명 
+
 <br><br>
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
