@@ -51,14 +51,17 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="structure"></a>설계도
 ![설계도](http://i.imgur.com/RmUjqXV.png)
 ####클래스 설명 
-* WMModel
+* __WMModel__
 
 이 프로젝트에서는 동영상을 다양한 방법으로 다루게 된다. PHAsset으로 로컬의 동영상의 메타정보를 가져와 다루기도 하고, 촬영한 동영상을 AVCaptureOutput으로 다루기도 한다. 이처럼 다양한 형태의 동영상을 하나의 모델로 wrapping하여 다루기 위해 다양한 동영상 형태에 대한 프로퍼티를 가지고 있는 모델 객체를 만들었다. Model객체는 VideoModel과 AudioModel로 realization된다. 
 
-* WMModelManager
+* __WMModelManager__
 
 동영상 데이터 모델들을 컨트롤하는 객체이다. 여러개의 동영상을 촬영하면, ModelManager가 가진 MutableArray에 그 동영상들을 하나씩 추가할 수 있도록 하고, 동영상을 삭제할 때에도 ModelManager의 삭제 메소드를 호출해 삭제하는 등, WMModelManager를 이용해서만 모델들을 컨트롤 하도록 설계했다.
 
+* __WMShootingVideoViewController__
+
+동영상 촬영 및 삭제 기능을 포함한다. AVFoundation Framework를 활용하여 카메라(Capture device)와 연결(Session)을 맺고 이에 대한 preview(AVCapturePreviewLayer)를 통해 카메라에서 촬영되는 것을 화면으로 보여주도록 구현한다. 또한 WMModelManager 객체를 프로퍼티로 가지고 있으면서, 촬영되는 동영상을 WMModelManager에 추가하고, 삭제 버튼을 누르면 역시 WMModelManager를 이용해 array의 lastObject메소드를 이용해 마지막에 촬영된 영상을 삭제한다.
 
 
 <br><br>
