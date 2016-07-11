@@ -50,7 +50,6 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 
 ## <a name="structure"></a>설계도
 ![설계도](http://i.imgur.com/RmUjqXV.png)
-####클래스 설명 
 * __WMModel__
 
 이 프로젝트에서는 동영상을 다양한 방법으로 다루게 된다. PHAsset으로 로컬의 동영상의 메타정보를 가져와 다루기도 하고, 촬영한 동영상을 AVCaptureOutput으로 다루기도 한다. 이처럼 다양한 형태의 동영상을 하나의 모델로 wrapping하여 다루기 위해 다양한 동영상 형태에 대한 프로퍼티를 가지고 있는 모델 객체를 만들었다. Model객체는 VideoModel과 AudioModel로 realization된다. 
@@ -63,8 +62,19 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 
 동영상 촬영 및 삭제 기능을 포함한다. AVFoundation Framework를 활용하여 카메라(Capture device)와 연결(Session)을 맺고 이에 대한 preview(AVCapturePreviewLayer)를 통해 카메라에서 촬영되는 것을 화면으로 보여주도록 구현한다. 또한 WMModelManager 객체를 프로퍼티로 가지고 있으면서, 촬영되는 동영상을 WMModelManager에 추가하고, 삭제 버튼을 누르면 역시 WMModelManager를 이용해 array의 lastObject메소드를 이용해 마지막에 촬영된 영상을 삭제한다.
 
+* __WMPlayAndShareViewController__
+촬영한 동영상들을 이어 붙여 재생할 수 있도록 하고, 로컬에 최종적으로 저장하는 기능을 제공한다. 역시 AVFoundation Framework의 output객체를 이용해 AVPlayerItem을 만들어 동영상 파일을 재생할 수 있도록 한다. 또한 저장 버튼을 누르면 특정 경로에 동영상 파일을 저장하게 되는데, 동영상파일이 중복되지 않도록 날짜+UUID 형태로 동영상 이름을 지정한다.
 
+* __WMShowVideosViewController__
+내 로컬에 있는 동영상들을 Collection View를 이용해 보여주는 기능을 제공한다. 로컬에서 동영상의 썸네일 이미지를 가져오기 위해 Photo Framework를 사용한다. 또한 사용된 이미지들을 캐싱하여 성능이슈를 해결한다.
+
+* __WMPlayAndShareViewController__
+로컬의 동영상을 플레이 해 보고, 공유할 수 있는 기능을 제공한다. 해당 기능을 구현하기 위해 Share Extension을 활용한다.
+
+* __WMVideoPlayView__
+PlayAndStoreViewController와 WMPlayAndShareViewController에서 중복해서 동영상을 플레이하는 view를 이용하고 있다. 동영상을 재생하는 기능은 동영상 관련 기능에 있어 가장 많이 재사용 될 수 있는 기능 중 하나라고 판단을 하여 이 부분을 분리하여 구현하기로 설계하였다. delegate를 직접 만들어 동영상이 끝나는 등의 이벤트가 발생하면 View Controller에게 알려 줄 수 있도록 설계하였다. 
 <br><br>
+
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
 - 컨스트레인트로 뷰의 배치를 지정하기 위해서는 view.translatesAutoresizingMaskIntoConstraints = NO; 를 해줘야하는 이유를 이해했다. super 뷰의 크기에 따라 child뷰의 크기가 auto resizing되는 방식이 iOS의 예전 기본 방식이 었는데, 오토레이아웃이 도입되면서 auto resizing을 하는 부분이 컨스트레인트로 만들어지게 된다. 따라서 auto resizing에 해당하는 컨스트레인트가 생성되지 않도록 설정을 해줘야만 내가 의도하는대로 컨스트레인트가 충돌나지 않고 설정 할 수 있다는 것을 알게되었다.
