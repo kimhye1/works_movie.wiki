@@ -51,7 +51,8 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 ## <a name="structure"></a>설계도
 ![설계도](http://i.imgur.com/RmUjqXV.png)
 #####클래스 설명 
-#####WMModel
+WMModel
+***
 이번 프로젝트에서는 동영상을 다양한 방법으로 다루게 된다. PHAsset으로 로컬의 동영상의 메타정보를 가져와 다루기도 하고, 촬영한 동영상을 AVCaptureOutput으로 다루기도 한다. 이처럼 다양한 형태의 동영상을 하나의 모델로 wrapping하여 다루기 위해 다양한 동영상 형태에 대한 프로퍼티를 가지고 있는 모델 객체를 만들기로 하였다. Model객체는 VideoModel과 AudioModel로 realization된다. 이 두 클래스는 WMModel을 상속받아 만들어지게 되는데, 후에 배경음악을 추가하게 되면 이런 리소스도 같은 방법으로 다룰 수 있도록 할 예정이다.
 
 
