@@ -62,7 +62,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 
 동영상 촬영 및 삭제 기능을 포함한다. AVFoundation Framework를 활용하여 카메라(Capture device)와 연결(Session)을 맺고 이에 대한 preview(AVCapturePreviewLayer)를 통해 카메라에서 촬영되는 것을 화면으로 보여주도록 구현한다. 또한 WMModelManager 객체를 프로퍼티로 가지고 있으면서, 촬영되는 동영상을 WMModelManager에 추가하고, 삭제 버튼을 누르면 역시 WMModelManager를 이용해 array의 lastObject메소드를 이용해 마지막에 촬영된 영상을 삭제한다.
 
-* __WMPlayAndShareViewController__
+* __WMPlayAndStoreViewController__
 
 촬영한 동영상들을 이어 붙여 재생할 수 있도록 하고, 로컬에 최종적으로 저장하는 기능을 제공한다. 역시 AVFoundation Framework의 output객체를 이용해 AVPlayerItem을 만들어 동영상 파일을 재생할 수 있도록 한다. 또한 저장 버튼을 누르면 특정 경로에 동영상 파일을 저장하게 되는데, 동영상파일이 중복되지 않도록 날짜+UUID 형태로 동영상 이름을 지정한다.
 
