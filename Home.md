@@ -102,10 +102,12 @@ https://developer.apple.com/library/prerelease/content/documentation/WindowsView
 - 로컬 디바이스에 저장된 사진 가져오는 애플 샘플 코드
 https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html
 
-- AVCaptureSession 관련 참고 자료<br>
+- AVFoundation <br>
 https://www.youtube.com/watch?v=Xv1FfqVy-KM 
-https://developer.apple.com/library/ios/samplecode/AVCam/Listings/AVCam_AAPLCameraViewController_m.html#//apple_ref/doc/uid/DTS40010112-AVCam_AAPLCameraViewController_m-DontLinkElementID_6   
-https://books.google.co.kr/books?id=2sajAgAAQBAJ&pg=PT425&lpg=PT425&dq=AVCaptureSession&source=bl&ots=PcKCc5WLxe&sig=KEv9xGp-eE16TC4fzZGH4E45iZk&hl=ko&sa=X&ved=0ahUKEwj538PJtM_NAhVJGJQKHYQVDpoQ6AEIUzAJ#v=onepage&q=AVCaptureSession&f=false
+https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3
+https://www.invasivecode.com/weblog/a-very-cool-custom-video-camera-with/?doing_wp_cron=1468052640.3433840274810791015625
+https://www.invasivecode.com/weblog/a-quasi-real-time-video-processing-on-ios-in/
+https://www.objc.io/issues/23-video/capturing-video/
  
 - circular button<br>
 http://stackoverflow.com/questions/6952755/how-to-create-a-round-button
