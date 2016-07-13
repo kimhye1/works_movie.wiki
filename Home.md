@@ -28,7 +28,7 @@ _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라�
 <br><br>
 
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
-![일정 산정 및 상세 기능 명세](http://i.imgur.com/AqeUPKD.png)
+![일정 산정 및 상세 기능 명세](http://i.imgur.com/ShDE8P8.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing
 <br><br>
 
