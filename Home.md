@@ -17,7 +17,8 @@
 _짧은 동영상을 촬영하여 파일로 아카이빙 및 재생 기능 (라인의 스냅무비 참고)_
 <br><br>
 
-![Imgur](http://i.imgur.com/13YERlJ.png)
+![Imgur](http://i.imgur.com/80R2CPh.png)
+
 
 ## <a name="purpose"></a>목표 및 예상 결과물
 - 목표
