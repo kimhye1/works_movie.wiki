@@ -36,14 +36,14 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 <br><br>
 
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
-![일정 산정 및 상세 기능 명세](http://i.imgur.com/ShDE8P8.png)
+![일정 산정 및 상세 기능 명세](http://i.imgur.com/5YWQvRK.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing
 <br>
 마일스톤 버전별 변경 사항 요약 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit#gid=155774103
 <br><br>
 
 ## <a name="prototype"></a>프로토타입 및 Flow 설계
-![flow설계](http://i.imgur.com/5YWQvRK.png)
+![flow설계](http://i.imgur.com/nefzubE.jpg)
 
 ① Root 뷰컨트롤러에는 동영상 촬영 버튼과 내 동영상 보기 버튼이 있다. 동영상 촬영 버튼을 누르면 카메라로 촬영되는 화면이 뜬다.<br><br>
 ② 촬영 버튼을 누르면 버튼을 누르고 있는 시간 동안 동영상이 녹화되고 버튼에서 손을 떼면 녹화가 중지된다. 휴지통 모양 버튼을 누르면 이전 터치에서 녹화된 동영상이 리셋된다. 확인 버튼을 누르면 동영상 촬영이 완료되고, WMPlayAndStoreVideoViewController로 이동한다.<br><br>
