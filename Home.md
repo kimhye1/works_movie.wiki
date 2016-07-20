@@ -108,9 +108,18 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 <br><br>
 
 ## <a name="reference"></a>참고 문헌
-- AV Foundation framework
-Custom Camera View & Taking Photos : https://www.youtube.com/watch?v=Xv1FfqVy-KM 
-AVFoundation Programming Guide : https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3
+- AV Foundation framework <br>
+Custom Camera View & Taking Photos : https://www.youtube.com/watch?v=Xv1FfqVy-KM  <br>
+AVFoundation Programming Guide : https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3 <br>
+AVFoundation Programming Guide 번역 자료 : http://mygeni.tistory.com/116 <br>
+AVFoundation Programming Guide 번역 자료 : http://blog.naver.com/PostView.nhn?blogId=woohmh&logNo=30187707540&parentCategoryNo=&categoryNo=54&viewDate=&isShowPopularPosts=false&from=postView
+ <br>
+AVCaptureSession 참고 도서 : https://books.google.co.kr/books?id=2sajAgAAQBAJ&pg=PT425&lpg=PT425&dq=AVCaptureSession&source=bl&ots=PcKCc5WLxe&sig=KEv9xGp-eE16TC4fzZGH4E45iZk&hl=ko&sa=X&ved=0ahUKEwj538PJtM_NAhVJGJQKHYQVDpoQ6AEIUzAJ#v=onepage&q=AVCaptureSession&f=false <br>
+custom video camera with AVFoundation : https://www.invasivecode.com/weblog/a-very-cool-custom-video-camera-with/?doing_wp_cron=1468052640.3433840274810791015625 <br>
+real time video processing on iOS with AVFoundation : https://www.invasivecode.com/weblog/a-quasi-real-time-video-processing-on-ios-in/ <br>
+capturing video on iOS : https://www.objc.io/issues/23-video/capturing-video/ <br>
+Record Video With AVCaptureSession : http://www.ios-developer.net/iphone-ipad-programmer/development/camera/record-video-with-avcapturesession-2 <br>
+
 
 
 - 로컬 디바이스에 저장된 사진 가져오는 애플 샘플 코드
