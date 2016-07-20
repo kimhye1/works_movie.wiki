@@ -108,8 +108,10 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 <br><br>
 
 ## <a name="reference"></a>참고 문헌
-- 컬렉션 뷰 참고 자료
-https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1
+- AV Foundation framework
+Custom Camera View & Taking Photos : https://www.youtube.com/watch?v=Xv1FfqVy-KM 
+AVFoundation Programming Guide : https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3
+
 
 - 로컬 디바이스에 저장된 사진 가져오는 애플 샘플 코드
 https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html
