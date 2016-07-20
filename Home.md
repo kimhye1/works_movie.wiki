@@ -57,7 +57,7 @@ Feature에 따른 상세 기능 명세
 
 
 ## <a name="spec"></a>스펙
-
+<br><br>
 
 ## <a name="technicalReview"></a>기술 검토
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
