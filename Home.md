@@ -24,7 +24,7 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 필터, 모션 타이틀, 배경 음악으로 동영상을 다양하게 편집할 수 있는 기능을 제공한다.</sub><br>  
 
 ![스냅무비](http://i.imgur.com/vbY3AHh.png)
-<br><br>
+<br><br><br>
 
 ## <a name="purpose"></a>목표 및 예상 결과물
 - 목표
@@ -34,7 +34,7 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 
 - 예상 결과물
   - LINE 스냅무비를 벤치 마킹하여 1. 짧은 동영상을 여러개 찍을 수 있는 기능 2. 녹화된 동영상들을 하나의 동영상으로 합치는 기능 3. 하나로 합친 동영상을 인코딩하여 로컬에 저장하는 기능 4. 로컬에 저장된 동영상을 공유하는 기능을 포함하는 독립적인 앱을 구현한다. 
-<br><br>
+<br><br><br>
 
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
 ![일정 산정 및 상세 기능 명세](http://i.imgur.com/0tO5jgm.png)<br><br>
@@ -43,7 +43,7 @@ Feature에 따른 상세 기능 명세
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing <br><br>
 마일스톤 버전별 변경 사항 요약 
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit#gid=155774103
-<br><br>
+<br><br><br>
 
 ## <a name="prototype"></a>프로토타입 및 Flow 설계
 ![flow설계](http://i.imgur.com/nefzubE.jpg)
@@ -53,7 +53,8 @@ Feature에 따른 상세 기능 명세
 ③ 동영상 재생 버튼을 누르면 촬영한 영상이 재생된다. 백 버튼을 누르면 촬영 화면으로 다시 돌아간다. 촬영 모양 버튼을 누르면 새로운 동영상 촬영 화면으로 넘어간다. 저장 버튼을 누르면 녹화된 영상이 로컬에 저장된다.<br><br>
 ④ Root 뷰컨트컨트롤러에서 내 동영상 보기 버튼을 누르면 로컬에 저장돼 있는 동영상 리스트를 불러온다. 동영상 리스트 중 하나를 선택해 확인 버튼을 누르면 WMTrimVideoViewController로 이동한다.<br><br>
 ⑤ 여기서는 Pen 제스쳐로 동영상을 잘라낼(trim) 영역을 지정하여 잘라낼 수 있다. 취소 버튼을 누르면 전 단계인 동영상 리스트 뷰로 넘어가고, 완료 버튼을 누르면  WMPlayAndShareViewController로 이동한다.<br><br>
-⑥ 재생 버튼을 누르면 편집된 동영상이 재생된다. 백버튼을 누르면 이전의 편집 화면으로 돌아간다. 공유 버튼을 누르면 동영상이 공유된다.<br><br>
+⑥ 재생 버튼을 누르면 편집된 동영상이 재생된다. 백버튼을 누르면 이전의 편집 화면으로 돌아간다. 공유 버튼을 누르면 동영상이 공유된다.
+<br><br><br>
 
 
 ## <a name="spec"></a>스펙
@@ -63,7 +64,8 @@ Feature에 따른 상세 기능 명세
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
 - AV Foundation Framework : 카메라 촬영 화면을 앱에 노출
 - PHAsset : 로컬에 저장된 이미지를 불러오기 위함 
-- Share Extension : 동영상 공유 기능 <br><br>
+- Share Extension : 동영상 공유 기능 
+<br><br><br>
 
 ## <a name="structure"></a>설계도
 ![설계도](http://i.imgur.com/RmUjqXV.png)
@@ -94,7 +96,7 @@ Feature에 따른 상세 기능 명세
 * __WMVideoPlayView__
 
 PlayAndStoreViewController와 WMPlayAndShareViewController에서 중복해서 동영상을 플레이하는 view를 이용하고 있다. 동영상을 재생하는 기능은 동영상 관련 기능에 있어 가장 많이 재사용 될 수 있는 기능 중 하나라고 판단을 하여 이 부분을 분리하여 구현하기로 설계하였다. delegate를 직접 만들어 동영상이 끝나는 등의 이벤트가 발생하면 View Controller에게 알려 줄 수 있도록 설계하였다. 
-<br><br>
+<br><br><br>
 
 
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
@@ -110,7 +112,7 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 - Collection View에 등록해둔 UICollectionViewCell객체는 initWithFrame:메소드로 초기화 된다는 점을 알게되었다.(UICollectionViewCell을 상속받은 객체에 init을 오버라이딩하여 필요한 초기화 작업을 했는데 아무런 변화가 없어 한참 시간을 보냈는데, 알고보니, UICollectionViewCell은 내가 직접 생성하지 않고 CollectionView에 등록해두면 CollectionView가 생성하게 되는데, 이때 CollectionView가 Cell을 초기화하는 메소드가 initWithFrame:여서 내가 구현한 코드가 하나도 실행이 안되는 것이었다
 
 - 실제 이미지를 그대로 가져와 Collection view에 넣어 표시하다보니, 큰 이미지들이 동시에 표시되어야해서 화면이 버벅이다가 결국 메모리가 넘쳐 앱이 죽어버리는 현상이 발생했다. Collection View에 표시되는 이미지는 굉장히 작은데, 원본 이미지를 가져올 필요는 없다고 생각됐고, PHImageManager에서 이미지를 불러올 때, 이미지 크기를 지정하여 보내면 그 크기에 맞는 thumbnail로 UIImage를 받을 수 있다는 점을 알게 되었다.
-<br><br>
+<br><br><br>
 
 ## <a name="reference"></a>참고 문헌
 - AV Foundation framework <br>
