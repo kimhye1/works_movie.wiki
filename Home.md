@@ -41,7 +41,7 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 ![상세기능](http://i.imgur.com/jnhki9R.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing <br><br>
 마일스톤 버전별 변경 사항 요약 
-![버전별 변경사항](http://i.imgur.com/tY673Pn.png)
+![버전별 변경사항](http://i.imgur.com/2RfD55z.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit#gid=155774103
 <br><br>
 
