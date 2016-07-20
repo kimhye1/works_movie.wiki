@@ -4,10 +4,11 @@
 ##### 2. [목표 및 예상 결과물](#purpose)
 ##### 3. [Feature일정 산정 및 상세 기능 명세](#schedule)
 ##### 4. [프로토타입 및 Flow 설계](#prototype)
-##### 5. [기술 검토](#technicalReview)
-##### 6. [설계도](#structure)
-##### 7. [이슈 내용 (문제점 & 해결 방법)](#problemAndSolution)
-##### 8. [참고 문헌](#reference)
+##### 5. [스펙](#spec)
+##### 6. [기술 검토](#technicalReview)
+##### 7. [설계도](#structure)
+##### 8. [이슈 내용 (문제점 & 해결 방법)](#problemAndSolution)
+##### 9. [참고 문헌](#reference)
 
 <br>
 ***
