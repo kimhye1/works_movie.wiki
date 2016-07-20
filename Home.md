@@ -55,6 +55,10 @@ Feature에 따른 상세 기능 명세
 ⑤ 여기서는 Pen 제스쳐로 동영상을 잘라낼(trim) 영역을 지정하여 잘라낼 수 있다. 취소 버튼을 누르면 전 단계인 동영상 리스트 뷰로 넘어가고, 완료 버튼을 누르면  WMPlayAndShareViewController로 이동한다.<br><br>
 ⑥ 재생 버튼을 누르면 편집된 동영상이 재생된다. 백버튼을 누르면 이전의 편집 화면으로 돌아간다. 공유 버튼을 누르면 동영상이 공유된다.<br><br>
 
+
+## <a name="spec"></a>스펙
+
+
 ## <a name="technicalReview"></a>기술 검토
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
 - AV Foundation Framework : 카메라 촬영 화면을 앱에 노출
