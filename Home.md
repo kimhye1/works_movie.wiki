@@ -111,23 +111,23 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 - AV Foundation framework <br>
   - Custom Camera View & Taking Photos : <br> https://www.youtube.com/watch?v=Xv1FfqVy-KM  <br>
   - AVFoundation Programming Guide : https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3 <br>
-  - AVFoundation Programming Guide 번역 자료 : http://mygeni.tistory.com/116 <br>
-  - AVFoundation Programming Guide 번역 자료 : http://blog.naver.com/PostView.nhn?blogId=woohmh&logNo=30187707540&parentCategoryNo=&categoryNo=54&viewDate=&isShowPopularPosts=false&from=postView
+  - AVFoundation Programming Guide 번역 자료 : <br> http://mygeni.tistory.com/116 <br>
+  - AVFoundation Programming Guide 번역 자료 : <br> http://blog.naver.com/PostView.nhn?blogId=woohmh&logNo=30187707540&parentCategoryNo=&categoryNo=54&viewDate=&isShowPopularPosts=false&from=postView
  <br>
-  - AVCaptureSession 참고 도서 : https://books.google.co.kr/books?id=2sajAgAAQBAJ&pg=PT425&lpg=PT425&dq=AVCaptureSession&source=bl&ots=PcKCc5WLxe&sig=KEv9xGp-eE16TC4fzZGH4E45iZk&hl=ko&sa=X&ved=0ahUKEwj538PJtM_NAhVJGJQKHYQVDpoQ6AEIUzAJ#v=onepage&q=AVCaptureSession&f=false <br>
-  - custom video camera with AVFoundation : https://www.invasivecode.com/weblog/a-very-cool-custom-video-camera-with/?doing_wp_cron=1468052640.3433840274810791015625 <br>
-  - real time video processing on iOS with AVFoundation : https://www.invasivecode.com/weblog/a-quasi-real-time-video-processing-on-ios-in/ <br>
-  - capturing video on iOS : https://www.objc.io/issues/23-video/capturing-video/ <br>
-  - Record Video With AVCaptureSession : http://www.ios-developer.net/iphone-ipad-programmer/development/camera/record-video-with-avcapturesession-2 <br>
-  - Merging Audio and Video in Native iOS : http://developer.telerik.com/featured/merging-audio-video-native-ios/ <br>
-  - Merge multiple videos in objective-c : https://iosdevelopercloud.wordpress.com/2014/09/14/merge-multiple-videos-in-objective-c/ <br>
-  - Setting the orientation of video with AV Foundation : https://developer.apple.com/library/ios/qa/qa1744/_index.html#top <br>
-  - Capturing videos on the iPhone and rotating them based on orientation : http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br><br>
+  - AVCaptureSession 참고 도서 : <br> https://books.google.co.kr/books?id=2sajAgAAQBAJ&pg=PT425&lpg=PT425&dq=AVCaptureSession&source=bl&ots=PcKCc5WLxe&sig=KEv9xGp-eE16TC4fzZGH4E45iZk&hl=ko&sa=X&ved=0ahUKEwj538PJtM_NAhVJGJQKHYQVDpoQ6AEIUzAJ#v=onepage&q=AVCaptureSession&f=false <br>
+  - custom video camera with AVFoundation : <br> https://www.invasivecode.com/weblog/a-very-cool-custom-video-camera-with/?doing_wp_cron=1468052640.3433840274810791015625 <br>
+  - real time video processing on iOS with AVFoundation : <br> https://www.invasivecode.com/weblog/a-quasi-real-time-video-processing-on-ios-in/ <br>
+  - capturing video on iOS : <br> https://www.objc.io/issues/23-video/capturing-video/ <br>
+  - Record Video With AVCaptureSession : <br> http://www.ios-developer.net/iphone-ipad-programmer/development/camera/record-video-with-avcapturesession-2 <br>
+  - Merging Audio and Video in Native iOS : <br> http://developer.telerik.com/featured/merging-audio-video-native-ios/ <br>
+  - Merge multiple videos in objective-c : <br> https://iosdevelopercloud.wordpress.com/2014/09/14/merge-multiple-videos-in-objective-c/ <br>
+  - Setting the orientation of video with AV Foundation : <br> https://developer.apple.com/library/ios/qa/qa1744/_index.html#top <br>
+  - Capturing videos on the iPhone and rotating them based on orientation : <br>  http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br><br>
 
 
 - Collection view <br>
-  - Collection view Programming Guide for iOS : https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1 <br>
-  - getting images from local device sample code : 
+  - Collection view Programming Guide for iOS : <br> https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1 <br>
+  - getting images from local device sample code : <br> 
 https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html <br>
 
 - App life cycle <br>
