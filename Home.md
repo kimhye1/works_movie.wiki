@@ -40,13 +40,7 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 상세 마일스톤에 따른 상세 기능 명세 
 ![상세기능](http://i.imgur.com/jnhki9R.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing <br><br>
-- 마일스톤 버전별 변경 사항 요약 
-  - 2016.07.18
-    - 변경 내용 요약 : Due date update, Done date update
-    - AVFoundationFramework의 구조를 잘 이해하게 되어 예상보다 빠르게 Feature를 완료하였습니다. 이에 따라 Due date를 업데이트 하였습니다. 현재까지는 인턴 과제로 주어진 기능에 대한 마일스톤 일정만 정의되어 있었는데, 외에도 멀티미디어 편집에 관련해 추가로 구현하고 싶은 기능들이 많아 이를 추가할 예정입니다.
-    - 반성 및 회고 : 인턴기간동안 성취하고 싶은 것이 많아 퇴근 후와 주말 시간에도 여러 예제들과 레퍼런스 문서를 읽어 보았습니다. 아이폰 앱 개발을 거의 처음 시작 하는 수준에서 이제는 Objective C에 대해 꽤 많이 익숙해 짐을 느끼게 되었고, 단순히 AVFoundationFramework API 이용 방법만 알고 구현하는 것이 아니라 멀티미디어의 구조와 프로세싱 과정을 이해해가고 있다고 느끼고 있습니다.
-
-![버전별 변경사항](http://i.imgur.com/2RfD55z.png)
+마일스톤 버전별 변경 사항 요약 
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit#gid=155774103
 <br><br>
 
