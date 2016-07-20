@@ -109,7 +109,7 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
 
 ## <a name="reference"></a>참고 문헌
 - AV Foundation framework <br>
-  - Custom Camera View & Taking Photos : https://www.youtube.com/watch?v=Xv1FfqVy-KM  <br>
+  - Custom Camera View & Taking Photos : <br> https://www.youtube.com/watch?v=Xv1FfqVy-KM  <br>
   - AVFoundation Programming Guide : https://developer.apple.com/library/ios/documentation/AudioVideo/Conceptual/AVFoundationPG/Articles/00_Introduction.html#//apple_ref/doc/uid/TP40010188-CH1-SW3 <br>
   - AVFoundation Programming Guide 번역 자료 : http://mygeni.tistory.com/116 <br>
   - AVFoundation Programming Guide 번역 자료 : http://blog.naver.com/PostView.nhn?blogId=woohmh&logNo=30187707540&parentCategoryNo=&categoryNo=54&viewDate=&isShowPopularPosts=false&from=postView
@@ -125,27 +125,26 @@ Collection view는 자기 자신이 가진 cell들을 grid방식으로 표현을
   - Capturing videos on the iPhone and rotating them based on orientation : http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br><br>
 
 
-
 - Collection view <br>
   - Collection view Programming Guide for iOS : https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1 <br>
   - getting images from local device sample code : 
 https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html <br>
 
 - App life cycle <br>
-http://rhammer.tistory.com/94
+  - http://rhammer.tistory.com/94
  
 - star uml 사용법 참고  <br>
   - http://www.nextree.co.kr/p6753/
   - https://developer.apple.com/library/prerelease/content/documentation/General/Conceptual/DevPedia-CocoaCore/MVC.html#//apple_ref/doc/uid/TP40008195-CH32-SW1
 
 - icon image sorce <br>
-https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&sqi=2&ved=0ahUKEwiGzdzj_ODNAhXFFZQKHRmsDpcQFgglMAA&url=https%3A%2F%2Ficons8.com%2Ffree-ios-7-icons-in-vector%2F&usg=AFQjCNGOmhU100BDAuuK3NJAv97lvt5Lhw&sig2=xDI_2GZUraBzw0TS87UFSQ
+  - https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&sqi=2&ved=0ahUKEwiGzdzj_ODNAhXFFZQKHRmsDpcQFgglMAA&url=https%3A%2F%2Ficons8.com%2Ffree-ios-7-icons-in-vector%2F&usg=AFQjCNGOmhU100BDAuuK3NJAv97lvt5Lhw&sig2=xDI_2GZUraBzw0TS87UFSQ
 
 - make circular button <br>
-http://stackoverflow.com/questions/6952755/how-to-create-a-round-button
+  - http://stackoverflow.com/questions/6952755/how-to-create-a-round-button
 
 - CMTime 
-http://developer.apple.com/library/ios/#DOCUMENTATION/AudioVideo/Conceptual/AVFoundationPG/Articles/05_MediaRepresentations.html
+  -  http://developer.apple.com/library/ios/#DOCUMENTATION/AudioVideo/Conceptual/AVFoundationPG/Articles/05_MediaRepresentations.html
 
 - DACircularProgress
-https://github.com/danielamitay/DACircularProgress
+  - https://github.com/danielamitay/DACircularProgress
