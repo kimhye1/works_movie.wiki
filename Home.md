@@ -118,12 +118,13 @@ AVCaptureSession 참고 도서 : https://books.google.co.kr/books?id=2sajAgAAQBA
 custom video camera with AVFoundation : https://www.invasivecode.com/weblog/a-very-cool-custom-video-camera-with/?doing_wp_cron=1468052640.3433840274810791015625 <br>
 real time video processing on iOS with AVFoundation : https://www.invasivecode.com/weblog/a-quasi-real-time-video-processing-on-ios-in/ <br>
 capturing video on iOS : https://www.objc.io/issues/23-video/capturing-video/ <br>
-Record Video With AVCaptureSession : http://www.ios-developer.net/iphone-ipad-programmer/development/camera/record-video-with-avcapturesession-2 <br>
+Record Video With AVCaptureSession : http://www.ios-developer.net/iphone-ipad-programmer/development/camera/record-video-with-avcapturesession-2 <br><br>
 
+- Collection view <br>
+Collection view Programming Guide for iOS : https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1 <br>
 
-
-- 로컬 디바이스에 저장된 사진 가져오는 애플 샘플 코드
-https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html
+getting images from local device sample code : 
+https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html <br>
 
 - AVFoundation <br>
 https://www.youtube.com/watch?v=Xv1FfqVy-KM 
