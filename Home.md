@@ -62,8 +62,13 @@ Feature에 따른 상세 기능 명세
 <br><br>
 
 ## <a name="technicalReview"></a>기술 검토
+- AV Foundation Framework
+ - [Camera Setting And Preview](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-video-camera-setting-and-preview) : AVCaptureSession, AVCaptureDevice, AVCaptureDeviceInput, AVCaptureVideoPrevieLayer, AVCaptureMovieFileOutput
+ - [Play Multiple Video](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Play-Video) : AVPlayer, AVQueuePlayer, 
+ - [Getting Thumbnail From Video](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Getting-thumbnail-from-video) : AVAssetImageGenerator
+ - [Merge & Store Video] : AVMutableCompositionTrack, AVAssetExportSession
+
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
-- AV Foundation Framework : 카메라 촬영 화면을 앱에 노출
 - PHAsset : 로컬에 저장된 이미지를 불러오기 위함 
 - Share Extension : 동영상 공유 기능 
 <br><br><br>
