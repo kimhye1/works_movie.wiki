@@ -11,5 +11,5 @@ NSArray *items = <#An array of player items#>;
 AVQueuePlayer *queuePlayer = [[AVQueuePlayer alloc] initWithItems:items];
 ``` 
 <br>
-queue의 재생은 play함수를 사용한다. Queue Player는 각 아이템을 차례대로 재생한다. <br>
+queue의 재생은 play함수를 사용한다. Queue Player는 각 아이템을 차례대로 재생한다. <br><br>
 ```[player play];```
