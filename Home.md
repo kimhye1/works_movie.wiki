@@ -37,7 +37,7 @@ LINE 스냅무비는 30초 이내로 영상을 만들고 꾸밀 수 있는 어�
 <br><br><br>
 
 ## <a name="schedule"></a>Feature일정 산정 및 상세 기능 명세
-![일정 산정 및 상세 기능 명세](http://i.imgur.com/0tO5jgm.png)<br><br>
+![일정 산정 및 상세 기능 명세](http://i.imgur.com/1scAnwF.png)<br><br>
 Feature에 따른 상세 기능 명세 
 ![상세기능](http://i.imgur.com/K5fLbNI.png)
 링크 : https://docs.google.com/spreadsheets/d/1wURn4_IyiLLgbP86Q_dGl-AQdaVlH3d-m-1O4MJC-2w/edit?usp=sharing <br><br>
