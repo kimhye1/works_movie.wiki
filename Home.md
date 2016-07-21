@@ -74,7 +74,7 @@ Feature에 따른 상세 기능 명세
     - AVQueuePlayer 
  - [Getting Thumbnail From Video [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Getting-thumbnail-from-video)
     - AVAssetImageGenerator
- - [Merge & Store Video [링크] ]
+ - [Merge & Store Video [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Merge-&-Store-Video)
     - AVMutableCompositionTrack
     - AVAssetExportSession
 
