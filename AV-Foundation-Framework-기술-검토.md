@@ -2,7 +2,7 @@
 
 ## Session  
 세션은 AVFoundation Framework의 가장 베이스가 되는 개념이다. <br>
-세션은 input(데이터를 생성하는 주체)에서 output(인풋에 들어왔는 결과가 계속 아웃풋에서 쌓인다)으로의 데이터 흐름을 관리하는 역할을 한다. <br>
+세션은 input에서 output으로의 데이터 흐름을 관리하는 역할을 한다. <br>
 ```AVCaptureSession *session = [[AVCaptureSession alloc] init];``` <br>
 와 같은 방법으로 간단히 선언할 수 있다.<br>
 
