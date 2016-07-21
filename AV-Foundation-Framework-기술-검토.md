@@ -1,4 +1,4 @@
-# Custom video camera with AVFoundation <br><br>
+# Custom video camera setting and preview with AVFoundation <br><br>
 
 # Session  
 세션은 AVFoundation Framework의 가장 베이스가 되는 개념으로, 세션은 input에서 output으로의 데이터 흐름을 관리하는 역할을 한다. <br><br>
