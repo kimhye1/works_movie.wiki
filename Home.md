@@ -93,14 +93,16 @@ Feature에 따른 상세 기능 명세
 
 ## <a name="spec"></a>제약 사항
 - iOS 버전 제약 사항<br><br>
+**최소 버전은 iOS 8.0으로 제약사항을 지정합니다.  **<br><br>
 사용하고 있는 기술 set들이 요구하는 최소 iOS 버전은 다음과 같습니다.<br><br>
 -GPU Image  - Core Image (part of iOS 5.0) <br>
 -AVFoundationFramework iOS 2.2<br>
-  이에 지원 최소 버전은 iOS 5.0으로 제약사항을 지정합니다.  <br>
+  - 
 
 - 단말기 제약 사항<br><br>
+**iPhon5, 5C, 5S, 6, 6S, 6SPuls, SE로 한정합니다.**<br><br>
 iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 iPhon4S가 제외되었고,<br> 
-화면의 비율이  현재 주로 사용되는 단말기와 현저하게 차이가 난다고 판단하여, 지원하는 하드웨어는 iPhon5, 5C, 5S, 6, 6S, 6SPuls, SE로 한정하기로 결정하였습니다.
+화면의 비율이  현재 주로 사용되는 단말기와 현저하게 차이가 난다고 판단하였습니다.
 
 
 
