@@ -46,7 +46,7 @@ Feature에 따른 상세 기능 명세
 <br><br><br>
 
 ## <a name="prototype"></a>프로토타입 및 Flow 설계
-![flow설계](http://i.imgur.com/pwgbF7B.jpg)
+![flow설계](http://i.imgur.com/s6r0mB7.jpg)
 
 ① 
 - Main 뷰컨트롤러에는 **동영상 촬영 버튼**과 **동영상 가져 오기 버튼**이 있다. 
