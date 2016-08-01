@@ -132,6 +132,7 @@ iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 
 <br><br><br>
 
 ## <a name="structure"></a>설계도
+새로운 설계도로 변경 예정 (2016.8.2)
 ![설계도](http://i.imgur.com/RmUjqXV.png)
 * __WMModel__
 
