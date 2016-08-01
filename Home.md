@@ -96,8 +96,10 @@ Feature에 따른 상세 기능 명세
 **최소 버전은 iOS 8.0으로 제약사항을 지정합니다.  **<br><br>
 사용하고 있는 기술 set들이 요구하는 최소 iOS 버전은 다음과 같습니다.<br>
 -GPU Image  - Core Image (part of iOS 5.0) <br>
--AVFoundationFramework iOS 2.2<br>
-  -추가 예정 
+-AVFoundationFramework iOS 2.2+<br>
+  -UIAlertController iOS 8.0+  
+-PHImageManager iOS 8.0+
+-PHCachingImageManager iOS 8.0+
 
 - 단말기 제약 사항<br><br>
 **iPhon5, 5C, 5S, 6, 6S, 6SPuls, SE로 한정합니다.**<br><br>
