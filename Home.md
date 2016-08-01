@@ -167,10 +167,12 @@ PlayAndStoreViewController와 WMPlayAndShareViewController에서 중복해서 �
 ## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
 - [AutoLayout과 AutoResizingMask에 관한 이해 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-AutoLayout%EA%B3%BC-AutoResizingMask)
 - [Collection View를 이용해 로컬의 이미지들을 불러올 때, 메모리 관리를 위한 이미지 캐싱에 관한 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell%EC%9D%98-%EC%9E%AC%EC%82%AC%EC%9A%A9)
-- Collection View의 Cell이 재사용 되는 메커니즘에 대한 이해.
-- Collection View에서 Cell을 재활용함에 따라 선택되지 않은 Cell이 선택된 것 처럼 표시되게 된 이슈
-- 전/후방 카메라 전환시 발생한 이슈
-- 카메라로 동영상 촬영시 Orientation이 자동으로 가로로 설정되어 이를 변경하는 이슈
+- [Collection View의 Cell이 재사용 되는 메커니즘에 대한 이해. [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell%EC%9D%98-%EC%9E%AC%EC%82%AC%EC%9A%A9
+)
+- [Collection View에서 Cell을 재활용함에 따라 선택되지 않은 Cell이 선택된 것 처럼 표시되게 된 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell-%EC%9E%AC%ED%99%9C%EC%9A%A9-%EC%9D%B4%EC%8A%88)
+- [전/후방 카메라 전환시 발생한 이슈 [링크 ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-%EC%A0%84-%ED%9B%84%EB%B0%A9-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A0%84%ED%99%98%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%9D%B4%EC%8A%88
+)
+- [카메라로 동영상 촬영시 Orientation이 자동으로 가로로 설정되어 이를 변경하는 이슈 [링크] ]()
 - viewDidLoad/viewWillAppear에 관한 이슈
 - Main쓰레드에서 View를 업데이트하여야 하는데, 이를 이해하지 못해 발생한 이슈
 <br><br><br>
