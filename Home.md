@@ -136,8 +136,9 @@ iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 
 <br><br><br>
 
 ## <a name="structure"></a>설계도
-새로운 설계도로 변경 예정 (2016.8.2)
+새로운 설계도로 변경 예정 
 ![설계도](http://i.imgur.com/RmUjqXV.png)
+
 * __WMModel__
 
 이 프로젝트에서는 동영상을 다양한 방법으로 다루게 된다. PHAsset으로 로컬의 동영상의 메타정보를 가져와 다루기도 하고, 촬영한 동영상을 AVCaptureOutput으로 다루기도 한다. 이처럼 다양한 형태의 동영상을 하나의 모델로 wrapping하여 다루기 위해 다양한 동영상 형태에 대한 프로퍼티를 가지고 있는 모델 객체를 만들었다. Model객체는 VideoModel과 AudioModel로 realization된다. 
