@@ -197,13 +197,41 @@ PlayAndStoreViewController와 WMPlayAndShareViewController에서 중복해서 �
   - Merging Audio and Video in Native iOS : <br> http://developer.telerik.com/featured/merging-audio-video-native-ios/ <br>
   - Merge multiple videos in objective-c : <br> https://iosdevelopercloud.wordpress.com/2014/09/14/merge-multiple-videos-in-objective-c/ <br>
   - Setting the orientation of video with AV Foundation : <br> https://developer.apple.com/library/ios/qa/qa1744/_index.html#top <br>
-  - Capturing videos on the iPhone and rotating them based on orientation : <br>  http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br><br>
+  - Capturing videos on the iPhone and rotating them based on orientation : <br>  http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br>
+  - Capturing videos on the iPhone and rotating them based on orientation : <br>
+http://runkalrun.blogspot.kr/2013/01/capturing-videos-on-iphone-and-rotating.html <br>
+  - Setting the orientation of video with AV Foundation : <br>
+https://developer.apple.com/library/ios/qa/qa1744/_index.html#top <br>
+  - record and play audio using avfoundation framework : <br>
+http://www.appcoda.com/ios-avfoundation-framework-tutorial/ <br><br>
 
 
 - Collection view <br>
   - Collection view Programming Guide for iOS : <br> https://developer.apple.com/library/prerelease/content/documentation/WindowsViews/Conceptual/CollectionViewPGforIOS/Introduction/Introduction.html#//apple_ref/doc/uid/TP40012334-CH1-SW1 <br>
   - getting images from local device sample code : <br> 
-https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html <br>
+https://developer.apple.com/library/ios/samplecode/UsingPhotosFramework/Listings/SamplePhotosApp_AAPLRootListViewController_m.html <br><br>
+
+
+- Photos Framework <br>
+  - PHImageManager API Reference : <br>
+https://developer.apple.com/reference/photos/phimagemanager?language=objc <br>
+  - PHCachingImageManager API Refrence : <br>
+https://developer.apple.com/reference/photos/phcachingimagemanager?language=objc <br><br>
+
+- Extension <br>
+  - App Extension - iOS Developer Library : <br>
+https://developer.apple.com/library/ios/documentation/General/Conceptual/ExtensibilityPG/ <br>
+  - Share extension : <br>
+https://developer.apple.com/library/ios/documentation/General/Conceptual/ExtensibilityPG/Share.html#//apple_ref/doc/uid/TP40014214-CH12-SW1 <br>
+  - MacOS 10.10 & iOS 8 새기능 익스텐션(Extensions) 개념 잡기 : <br>
+http://www.letmecompile.com/extensions-for-macos-10-10-ios-8/ <br>
+  - Share Extension, UIActivityViewController, and UX Concerns in iOS 8 : <br>
+http://getnotebox.com/developer/uiactivityviewcontroller-ios-8/<br>
+  - Share Extension in iOS 8 : <br>
+http://www.theappguruz.com/blog/share-extension-in-ios-8 <br> 
+  - UIActivityViewController Class Reference : <br>
+https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIActivityViewController_Class/ <br><br>
+
 
 - App life cycle <br>
   - http://rhammer.tistory.com/94
