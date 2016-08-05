@@ -129,6 +129,7 @@ iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 
  - [Merge & Store Video [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Merge-&-Store-Video)
     - AVMutableCompositionTrack
     - AVAssetExportSession
+ - Record Audio 
 
 - Collection view : 아이폰의 카메라 롤 같은 Grid형식의 UI로 로컬의 동영상 리스트를 불러오기 위함 
 - PHAsset : 로컬에 저장된 이미지를 불러오기 위함 
