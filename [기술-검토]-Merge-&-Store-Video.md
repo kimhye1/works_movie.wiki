@@ -14,9 +14,9 @@ insertTimeRange 메소드를 이용해 time duration 만큼 해당 비디오를 
 [compositionVideoTrack insertTimeRange:CMTimeRangeMake(kCMTimeZero, videoAsset.duration) ofTrack:[[videoAsset tracksWithMediaType:AVMediaTypeVideo] objectAtIndex:0] atTime:insertTime error:nil];
 [soundtrackTrack insertTimeRange:CMTimeRangeMake(kCMTimeZero, videoAsset.duration) ofTrack:[[videoAsset tracksWithMediaType:AVMediaTypeAudio] objectAtIndex:0] atTime:insertTime error:nil];
 ```
+<br>
 
-
-## Store Video To Camera Roll
+## Store Video
 AVAssetExportSession을 사용해 동영상 데이터를 export 할 수 있다. <br>
 export하기 위해서는 AVAssetExportSession 객체에 output path를 지정해 주고, 인코딩을 할 파일 타입 등을 설정한다. <br>
  
