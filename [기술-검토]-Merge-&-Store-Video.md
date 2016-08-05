@@ -1,6 +1,7 @@
 ## Merge Video
 AVFoundation은 기존의 미디어 조각(일반적으로 하나이상의 비디오, 오디오 Track들)으로 새로운 asset을 생성하기위해 compositions을 사용한다. <br>
-동영상 데이터는 video track과 sound track으로 나눠지는데, merge를 할 때는 각각을 따로 떼어서 병합한 후 다시 인코딩 하는 작업이 필요하다. <br>
+동영상 데이터는 video track과 sound track으로 나눠지는데,<br> 
+merge를 할 때는 각각을 따로 떼어서 병합한 후 다시 인코딩 하는 작업이 필요하다. <br>
 
 ```
 self.composition = [[AVMutableComposition alloc] init];
