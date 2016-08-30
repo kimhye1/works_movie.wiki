@@ -138,9 +138,8 @@ iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 
 - Share Extension : 동영상 공유 기능 
 <br><br><br>
 
-## <a name="structure"></a>설계도
-새로운 설계도로 변경 예정 
-![설계도](http://i.imgur.com/RmUjqXV.png)
+## <a name="structure"></a>프로젝트 설계도
+![설계도](http://i.imgur.com/VTThOIm.png)
 
 * __WMModel__
 
@@ -169,20 +168,6 @@ iPhon4S 이전의 버전은, 이번에 iOS10으로의 업데이트 단말에서 
 * __WMVideoPlayView__
 
 PlayAndStoreViewController와 WMPlayAndShareViewController에서 중복해서 동영상을 플레이하는 view를 이용하고 있다. 동영상을 재생하는 기능은 동영상 관련 기능에 있어 가장 많이 재사용 될 수 있는 기능 중 하나라고 판단을 하여 이 부분을 분리하여 구현하기로 설계하였다. delegate를 직접 만들어 동영상이 끝나는 등의 이벤트가 발생하면 View Controller에게 알려 줄 수 있도록 설계하였다. 
-<br><br><br>
-
-
-## <a name="problemAndSolution"></a>이슈 내용 (문제점 & 해결 방법)
-- [AutoLayout과 AutoResizingMask에 관한 이해 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-AutoLayout%EA%B3%BC-AutoResizingMask)
-- [Collection View를 이용해 로컬의 이미지들을 불러올 때, 메모리 관리를 위한 이미지 캐싱에 관한 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell%EC%9D%98-%EC%9E%AC%EC%82%AC%EC%9A%A9)
-- [Collection View의 Cell이 재사용 되는 메커니즘에 대한 이해. [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell%EC%9D%98-%EC%9E%AC%EC%82%AC%EC%9A%A9
-)
-- [Collection View에서 Cell을 재활용함에 따라 선택되지 않은 Cell이 선택된 것 처럼 표시되게 된 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Collection-View-Cell-%EC%9E%AC%ED%99%9C%EC%9A%A9-%EC%9D%B4%EC%8A%88)
-- [전/후방 카메라 전환시 발생한 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-%EC%A0%84-%ED%9B%84%EB%B0%A9-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A0%84%ED%99%98%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%9D%B4%EC%8A%88
-)
-- [카메라로 동영상 촬영시 Orientation이 자동으로 가로로 설정되어 이를 변경하는 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-%EB%B9%84%EB%94%94%EC%98%A4-orientation)
-- [viewDidLoad/viewWillAppear에 관한 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-viewDidLoad-viewWillAppear%EC%97%90-%EA%B4%80%ED%95%9C-%EC%9D%B4%EC%8A%88)
-- [Main쓰레드에서 View를 업데이트하여야 하는데, 이를 이해하지 못해 발생한 이슈 [링크] ](https://github.com/kimhye1/works_movie/wiki/%5B%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9%5D-Main%EC%93%B0%EB%A0%88%EB%93%9C%EC%97%90%EC%84%9C%EC%9D%98-View-%EC%B2%98%EB%A6%AC)
 <br><br><br>
 
 ## <a name="reference"></a>참고 문헌
